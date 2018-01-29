@@ -1,1 +1,0 @@
-Welcome to the DataStructuresAndAlgorithmsInJava2ndEdition wiki!
